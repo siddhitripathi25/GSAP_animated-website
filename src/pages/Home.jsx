@@ -1,9 +1,9 @@
 import React from 'react'
-
+import Video from '../components/home/Video'
 const Home = () => {
   return (
     <div>
-      <h1 className="text-3xl font-bold text-white">Welcome to the Home Page!</h1>
+        <Video />
     </div>
   )
 }
